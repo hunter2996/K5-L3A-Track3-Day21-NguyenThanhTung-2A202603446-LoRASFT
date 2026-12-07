@@ -1,9 +1,9 @@
 # LAB 21 · Báo cáo (1 trang)
 
-Nhóm: [điền tên thành viên] · Máy: [điền: Colab T4 / GPU / Mac / CPU] · Adapter: [điền: live do nhóm train / recorded của GV]
-Đường: [điền: LogiX / tự do: dữ liệu của nhóm, benchmark của nhóm, hay cả hai] · Model: [điền: Qwen3-0.6B hoặc model nhóm chọn]
-Repo: [điền tên repo theo SUBMISSION.md] · Thành viên và đóng góp: xem `TEAM.md`
-Link adapter / GGUF: [điền link HF hoặc Drive] · Công cụ AI đã dùng: [điền, hoặc "không"]
+Nhóm: Nguyễn Thanh Tùng (2A202603446 - Cá nhân) · Máy: [điền: Colab T4 / GPU / Mac / CPU] · Adapter: [điền: live do nhóm train / recorded của GV]
+Đường: LogiX · Model: Qwen/Qwen3-0.6B
+Repo: K5-L3A-Track3-Day21-NguyenThanhTung-2A202603446-LoRASFT · Thành viên và đóng góp: xem `TEAM.md`
+Link adapter / GGUF: [điền link HF hoặc Drive] · Công cụ AI đã dùng: Antigravity (hỗ trợ cấu trúc repo và hướng dẫn quy trình)
 
 ## 1 · Mask audit
 [viết 2–3 câu: phần nào được tính loss, phần nào bị loại, vì sao]
